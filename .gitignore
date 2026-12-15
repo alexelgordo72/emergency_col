@@ -1,0 +1,30 @@
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+build/
+.DS_Store
+._*
+*.iml
+# Scripts Python de importacion/migracion/cruce RUFE (datos sensibles)
+*rufe*.py
+*RUFE*.py
+cruce_forense_rufe.py
+# Scripts RUFE y datos sensibles (no versionar)
+*.csv
+*.xlsx
+*.xls
+*.pdf
+*.sql
+*.sql.gz
+*.backup
+*.bak
+*.db
+*.sqlite
+*.sqlite3
+*.parquet
+backups_sgrd/
+# Scripts de migracion/importacion de lotes RUFE y datos sensibles
+migracion_lote_*.py
+migracion_*.py
+migrar_*.py
+procesar_*.py
