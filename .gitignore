@@ -9,3 +9,17 @@ build/
 *rufe*.py
 *RUFE*.py
 cruce_forense_rufe.py
+# Scripts RUFE y datos sensibles (no versionar)
+*.csv
+*.xlsx
+*.xls
+*.pdf
+*.sql
+*.sql.gz
+*.backup
+*.bak
+*.db
+*.sqlite
+*.sqlite3
+*.parquet
+backups_sgrd/
