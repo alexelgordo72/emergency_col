@@ -5,3 +5,7 @@ build/
 .DS_Store
 ._*
 *.iml
+# Scripts Python de importacion/migracion/cruce RUFE (datos sensibles)
+*rufe*.py
+*RUFE*.py
+cruce_forense_rufe.py
