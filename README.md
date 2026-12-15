@@ -115,3 +115,36 @@ sudo cp /tmp/ahe.html.preserve /var/www/sgrd_final/ahe.html
 sudo chown -R www-data:www-data /var/www/sgrd_final/
 sudo nginx -t && sudo systemctl reload nginx
 ```
+
+## Galeria Visual de Reportes e Identidad
+
+<table>
+  <tr>
+    <td align="center" width="50%">
+      <b>Distribucion por Edades</b><br>
+      <img src="reporte_edades_marcela_final.png" alt="Reporte Edades" width="100%" />
+    </td>
+    <td align="center" width="50%">
+      <b>Caracterizacion por Etnias</b><br>
+      <img src="reporte_etnias_marcela.png" alt="Reporte Etnias" width="100%" />
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="50%">
+      <b>Victimas y Discapacidad</b><br>
+      <img src="reporte_victimas_discapacidad_marcela.png" alt="Victimas y Discapacidad" width="100%" />
+    </td>
+    <td align="center" width="50%">
+      <b>Reporte Victimas (Consolidado)</b><br>
+      <img src="reporte_victimas_marcela_real.png" alt="Reporte Victimas" width="100%" />
+    </td>
+  </tr>
+</table>
+
+<details>
+  <summary><b>Ver iconos de aplicacion web (web/icons)</b></summary>
+
+  <img src="web/icons/Icon-192.png" alt="Icon 192" width="96" /> 
+  <img src="web/icons/Icon-512.png" alt="Icon 512" width="128" />
+
+</details>
